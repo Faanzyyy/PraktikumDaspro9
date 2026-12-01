@@ -47,7 +47,7 @@ public class BioskopWithScanner09 {
                     }
                     break;
                 case 2:
-                    System.out.println("--- DAFTAR PENONTON ---");
+                    System.out.println("---- DAFTAR PENONTON ----");
                     for (int i = 0; i < penonton.length; i++) {
                         for (int j = 0; j < penonton[i].length; j++) {
                             if (penonton[i][j] == null) {
