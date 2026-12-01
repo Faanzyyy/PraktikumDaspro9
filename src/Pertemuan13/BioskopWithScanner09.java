@@ -53,7 +53,7 @@ public class BioskopWithScanner09 {
                             if (penonton[i][j] == null) {
                                 System.out.print("***\t");
                             } else {
-                                System.out.print(penonton[i][j] + "\t");
+                                System.out.print(penonton[i][j] +"\t");
                             }
                         }
                         System.out.println();
