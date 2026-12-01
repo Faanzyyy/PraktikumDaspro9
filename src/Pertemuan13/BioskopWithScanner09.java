@@ -21,10 +21,20 @@ public class BioskopWithScanner09 {
                 case 1:
                     System.out.print("Masukkan nama: ");
                     nama = sc.nextLine();
+                    do {
                     System.out.print("Masukkan baris (1-4): ");
                     baris = sc.nextInt();
+                    if (baris < 1 || baris > 4) {
+                        System.out.println("Baris " + baris + " tidak tersedia! Pilih baris 1-4.");
+                    }
+                    } while (baris < 1 || baris > 4);
+                    do {
                     System.out.print("Masukkan kolom (1-2): ");
                     kolom = sc.nextInt();
+                    if (kolom < 1 || kolom > 4) {
+                        System.out.println("Kolom " + kolom + " tidak tersedia! Pilih kolom 1-4.");
+                    }
+                    } while (kolom < 1 || kolom > 4);
                     sc.nextLine();
 
                     if (baris < 1 || baris > 4 || kolom < 1 || kolom > 2) {
