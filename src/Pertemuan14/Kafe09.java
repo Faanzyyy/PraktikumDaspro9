@@ -10,7 +10,7 @@ public class Kafe09 {
         if (isMember) {
             System.out.println("Anda adalah member, dapatkan diskon 10% untuk setiap pembelian!");
         }
-              
+
         System.out.println(" ===== MENU RESTO KAFE ===== ");
         System.out.println("1. Kopi Hitam - Rp 15,000");
         System.out.println("2. Cappuccino - Rp 20,000");
@@ -21,7 +21,7 @@ public class Kafe09 {
         System.out.println("=========================");
         System.out.println("Silakan pilih menu yang Anda inginkan.");
     }
-    public static int hitungTotalHargaNoAbsen(int pilihanMenu, int banyakItem){
+    public static int hitungTotalHarga09(int pilihanMenu, int banyakItem){
         int[] hargaItems = {15000, 20000, 22000, 12000, 10000, 18000};
 
         int hargaTotal = hargaItems[pilihanMenu - 1] * banyakItem;
@@ -43,7 +43,7 @@ public class Kafe09 {
         System.out.print("Masukkan banyak item : ");
         int banyakItem = sc.nextInt();
 
-        int totalBayar = hitungTotalHargaNoAbsen(pilihanMenu, banyakItem);
+        int totalBayar = hitungTotalHarga09(pilihanMenu, banyakItem);
         System.out.println("Total yang harus dibayar adalah : Rp. " +totalBayar);
     }
 }
