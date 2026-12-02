@@ -25,7 +25,7 @@ public class Kafe09 {
         int[] hargaItems = {15000, 20000, 22000, 12000, 10000, 18000};
 
         int hargaTotal = hargaItems[pilihanMenu - 1] * banyakItem;
-        return hargaTotal;
+        
     }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -43,7 +43,7 @@ public class Kafe09 {
         System.out.print("Masukkan banyak item : ");
         int banyakItem = sc.nextInt();
 
-        int totalBayar = hitungTotalHarga09(pilihanMenu, banyakItem);
-        System.out.println("Total yang harus dibayar adalah : Rp. " +totalBayar);
+         hitungTotalHarga09(pilihanMenu, banyakItem);
+        System.out.println("Total yang harus dibayar adalah : Rp. " + totalBayar);
     }
 }
