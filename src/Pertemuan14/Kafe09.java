@@ -1,5 +1,6 @@
 package Pertemuan14;
 import java.util.Scanner;
+
 public class Kafe09 {
     public static void Menu(String namaPelanggan, boolean isMember, int jamKunjung) {
         System.out.println("Selamat datang, " + namaPelanggan + "!");
@@ -21,12 +22,14 @@ public class Kafe09 {
         System.out.println("=========================");
         System.out.println("Silakan pilih menu yang Anda inginkan.");
     }
-    public static int hitungTotalHarga09(int pilihanMenu, int banyakItem){
+
+    public static int hitungTotalHarga09(int pilihanMenu, int banyakItem) {
         int[] hargaItems = {15000, 20000, 22000, 12000, 10000, 18000};
 
         int hargaTotal = hargaItems[pilihanMenu - 1] * banyakItem;
-        
+        return hargaTotal;
     }
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Masukkan nama pengguna : ");
@@ -38,12 +41,31 @@ public class Kafe09 {
 
         Menu(namaPelanggan, isMember, jamKunjung);
 
-        System.out.print("Masukkan pilihan menu : ");
-        int pilihanMenu = sc.nextInt();
-        System.out.print("Masukkan banyak item : ");
-        int banyakItem = sc.nextInt();
+        String tambah = "";
+        int totalKeseluruhan = 0;
 
-         hitungTotalHarga09(pilihanMenu, banyakItem);
-        System.out.println("Total yang harus dibayar adalah : Rp. " + totalBayar);
+        do {
+            System.out.print("Masukkan pilihan menu : ");
+            int pilihanMenu = sc.nextInt();
+
+            if (pilihanMenu < 1 || pilihanMenu > 6) {
+                System.out.println("Menu tidak tersedia");
+                sc.nextLine();
+            } else {
+                System.out.print("Masukkan banyak item : ");
+                int banyakItem = sc.nextInt();
+                sc.nextLine();
+
+                int subtotal = hitungTotalHarga09(pilihanMenu, banyakItem);
+                totalKeseluruhan += subtotal;
+                System.out.println("Subtotal item ini : Rp. " + subtotal);
+            }
+
+            System.out.print("Apakah ingin menambah menu? (y/t): ");
+            tambah = sc.nextLine();
+        } while (tambah.equalsIgnoreCase("y"));
+
+        System.out.println("Total keseluruhan pesanan : Rp. " + totalKeseluruhan);
+        sc.close();
     }
 }
